@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Incidencias-Api/">
+    <Project Path="Incidencias/Incidencias.Api.csproj" />
+  </Folder>
+  <Folder Name="/Incidencias-Datos/">
+    <Project Path="Indicendicas.Datos/Incidencias.Datos.csproj" Id="0cefd92b-a3bf-41a1-a5ca-19156dddc93e" />
+  </Folder>
+  <Folder Name="/Incidencias-Generales/">
+    <Project Path="Incidencias.Generales/Incidencias.Generales.csproj" />
+  </Folder>
+  <Folder Name="/Incidencias-Log/">
+    <Project Path="Incidencias.Log/Incidencias.Log.csproj" Id="d5582853-bd92-4fe4-b9da-036eb44c21d4" />
+  </Folder>
+  <Folder Name="/Incidencias-Model/">
+    <Project Path="Incidencias.Model/Incidencias.Model.csproj" Id="55dac686-2a59-43d6-b112-1dda3c36758f" />
+  </Folder>
+</Solution>
